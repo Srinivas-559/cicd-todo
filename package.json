@@ -1,0 +1,13 @@
+{
+  "name": "todo-list-app",
+  "version": "1.0.0",
+  "description": "A mobile-responsive todo list application",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": ["todo", "javascript", "mobile-responsive", "github-pages"],
+  "author": "",
+  "license": "MIT"
+}
